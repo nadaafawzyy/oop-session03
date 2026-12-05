@@ -99,7 +99,7 @@ namespace oop_session03
     }
 
 
-    #region Assignment-oop02
+
     public class StandardShipment : Shipment
     {
         public StandardShipment(string trackingCode , string description , decimal weight, decimal deliveryFee, DeliveryAddress destination)
@@ -190,4 +190,3 @@ namespace oop_session03
     }
 }
 
-#endregion
